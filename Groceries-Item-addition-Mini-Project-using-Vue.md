@@ -1,4 +1,3 @@
-# Groceries Item addition Mini Project using Vue
 
 # Used Libraries
 - babel
